@@ -1,0 +1,4 @@
+# Normalise line endings across operating systems
+* text=auto
+*.ipynb text eol=lf
+*.py text eol=lf
